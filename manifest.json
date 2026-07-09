@@ -1,0 +1,37 @@
+{
+  "business": "Pampa Bakery",
+  "vertical": "bakery",
+  "category": "Panaderia (Peruvian)",
+  "city": "Paterson NJ",
+  "slug": "pampa-bakery",
+  "art_direction": "Ink + marigold panaderia; concha-inspired warmth",
+  "theme_key": "ink-marigold",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#141210",
+    "paper": "#FFFCFA",
+    "accent": "#F0A202",
+    "secondary": "#E85D4C"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(973) 345-4223",
+    "address": "52 Market St, Paterson NJ 07505",
+    "email": "perdome69@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
